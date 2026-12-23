@@ -195,3 +195,7 @@ documentation/locale/<lang>/LC_MESSAGES/manual.mo     compiled (used by generate
 * Preferences: `%APPDATA%\RocketMotorManager\preferences.json`
 * User label templates: `%APPDATA%\RocketMotorManager\label_templates\`
 * Log: `%LOCALAPPDATA%\RocketMotorManager\logs\rocket_motor_manager.log`
+
+## Website
+
+Documentation and more information about my altimeters and my rocketry projects: [Bear Altimeters](https://bear.altimeter.bdureau.com/)
